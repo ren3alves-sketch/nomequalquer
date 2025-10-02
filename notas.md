@@ -1,0 +1,2 @@
+-aprendi sobre os comandos init, status, commit
+-aprendi sobre pra que funciona o git
